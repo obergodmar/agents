@@ -86,6 +86,8 @@ For a native application port, a starting prompt is: "Use nixos-porting from Age
 
 For personal-host deployment, supply the infrastructure checkout for each operation. No personal infrastructure inventory is bundled.
 
+For parallel tasks in one clone, use `devenv-workflow` and follow [the Git worktree guide](skills/devenv-workflow/references/git-worktrees.md). It explains shared tooling, separate working directories, environment-file links, interactive and agent commands, rebases, and cleanup. Paths and branch policies belong to the consuming project.
+
 ## Develop and distribute
 
 Nix/devenv supplies tools; no global Node or pnpm is required:
